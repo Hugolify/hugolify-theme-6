@@ -1,0 +1,25 @@
+/* theme/components/main-menu.css */
+@layer components {
+  /* Uppercase and spaced, in the bar and in the panel of a phone alike. Only
+     the page the visitor is on is underlined, and the link under the
+     pointer. The header lays the menu out (layouts/header.css). */
+  header[role='banner'] .main-menu .nav {
+    letter-spacing: var(--header-nav-letter-spacing);
+    text-transform: uppercase;
+
+    a:where(:not(.btn)) {
+      text-decoration-line: none;
+
+      &.active,
+      &[aria-current='page'] {
+        text-decoration-line: underline;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          text-decoration-line: underline;
+        }
+      }
+    }
+  }
+}

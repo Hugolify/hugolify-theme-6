@@ -1,0 +1,22 @@
+{
+  "container": {
+    "maxWidth": {
+      "laptop": {
+        "$value": "calc({size.1280} + 2 * {gutter})",
+        "$type": "dimension",
+        "$description": "params.container.desktop 1280: the content stops at 1280px, 80px from the edge at 1440 and centred above. The gutter is added on top because the design system's .container is border-box."
+      },
+      "desktop": {
+        "$value": "calc({size.1280} + 2 * {gutter})",
+        "$type": "dimension"
+      }
+    },
+    "bleed": {
+      "laptop": {
+        "$value": "0px",
+        "$type": "dimension",
+        "$description": "A capped rung bleeds 0 (see css-base layouts/container.css): from 1440 up the container never spans the viewport."
+      }
+    }
+  }
+}

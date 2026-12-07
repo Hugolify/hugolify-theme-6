@@ -1,0 +1,8 @@
+/* theme/components/btn.css */
+@layer components {
+  /* Uppercase (--btn-text-transform) and spaced: the design system's .btn
+     reads no letter-spacing of its own. */
+  .btn {
+    letter-spacing: var(--btn-letter-spacing);
+  }
+}

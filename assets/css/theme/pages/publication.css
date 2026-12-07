@@ -1,0 +1,30 @@
+/* theme/pages/publication.css */
+@layer pages {
+  /* Once the page has a side column (tablet-wide), a publication reads like
+     a spread: the cover and the pages on the left, over the whole height;
+     the title tops the right column, the press card, the description and
+     the share button follow it. The left column spans three rows and the
+     last one is 1fr: its height lands there, and the title and the card
+     stay together at the top. On a phone the design system stacks the title,
+     the pages, then the rest. */
+  @media (--tablet-wide) {
+    .page-publications .container-single > .grid {
+      grid-template-rows: auto auto 1fr;
+
+      > .heading {
+        --grid-column: span 4 / -1;
+        grid-row: 1;
+      }
+
+      > .content {
+        --grid-column: 1 / span 8;
+        grid-row: 1 / span 3;
+      }
+
+      > .sidebar {
+        --grid-column: span 4 / -1;
+        grid-row: 2;
+      }
+    }
+  }
+}

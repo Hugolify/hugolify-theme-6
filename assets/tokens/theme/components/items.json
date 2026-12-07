@@ -1,0 +1,48 @@
+{
+  "items": {
+    "gap": {
+      "$value": "{size.40}",
+      "$type": "dimension",
+      "$description": "--bs-gutter-y 2.5rem, the cards stand a gutter apart both ways."
+    },
+    "posts": {
+      "cols": {
+        "tablet": {
+          "$value": "{items.publications.cols.tablet}",
+          "$type": "number",
+          "$description": "Posts run on the grid of the press covers, their thumbnails share its portrait format (hugo.yml)."
+        },
+        "desktop": {
+          "$value": "{items.publications.cols.desktop}",
+          "$type": "number"
+        }
+      }
+    },
+    "projects": {
+      "cols": {
+        "tablet": {
+          "$value": "2",
+          "$type": "number"
+        },
+        "desktop": {
+          "$value": "3",
+          "$type": "number",
+          "$description": "Three square projects to a row from --tablet-wide, read by theme/components/items.css."
+        }
+      }
+    },
+    "publications": {
+      "cols": {
+        "tablet": {
+          "$value": "3",
+          "$type": "number"
+        },
+        "desktop": {
+          "$value": "4",
+          "$type": "number",
+          "$description": "Four press covers to a row from --tablet-wide."
+        }
+      }
+    }
+  }
+}

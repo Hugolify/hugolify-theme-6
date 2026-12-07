@@ -1,0 +1,94 @@
+{
+  "btn": {
+    "borderRadius": {
+      "$value": "{radius.none}",
+      "$type": "dimension",
+      "$description": "$btn-border-radius 0."
+    },
+    "color": {
+      "background": {
+        "default": {
+          "$value": "transparent",
+          "$type": "color",
+          "$description": "button-variant(transparent, $primary...): the buttons are drawn as a black outline, and fill under the pointer."
+        },
+        "hover": {
+          "$value": "{color.brand.default}",
+          "$type": "color"
+        }
+      },
+      "border": {
+        "default": {
+          "$value": "{color.brand.default}",
+          "$type": "color"
+        },
+        "hover": {
+          "$value": "{color.brand.default}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "default": {
+          "$value": "{color.brand.default}",
+          "$type": "color"
+        },
+        "hover": {
+          "$value": "{color.on.brand}",
+          "$type": "color"
+        }
+      }
+    },
+    "control": {
+      "color": {
+        "background": {
+          "default": {
+            "$value": "transparent",
+            "$type": "color",
+            "$description": "The buttons of the interface (menu, filters, share, close) stand as their icon and label alone, greyed under the pointer only."
+          }
+        }
+      }
+    },
+    "fontSize": {
+      "$value": "{fontSize.text}",
+      "$type": "dimension",
+      "$description": "$btn-font-size, the body size 0.875rem."
+    },
+    "letterSpacing": {
+      "$value": "{letterSpacing.md}",
+      "$type": "dimension",
+      "$description": "0.05em. Read by theme/components/btn.css: the design system's .btn sets no letter-spacing of its own."
+    },
+    "lineHeight": {
+      "$value": "{lineHeight.normal}",
+      "$type": "number",
+      "$description": "$btn-line-height 1.5."
+    },
+    "padding": {
+      "block": {
+        "$value": "{size.12}",
+        "$type": "dimension",
+        "$description": "$btn-padding-y 0.75rem."
+      },
+      "inline": {
+        "$value": "{size.16}",
+        "$type": "dimension",
+        "$description": "$btn-padding-x 1rem."
+      }
+    },
+    "shadow": {
+      "default": {
+        "$value": "{shadow.none}",
+        "$type": "shadow"
+      },
+      "hover": {
+        "$value": "{shadow.none}",
+        "$type": "shadow"
+      }
+    },
+    "textTransform": {
+      "$value": "uppercase",
+      "$type": "string"
+    }
+  }
+}

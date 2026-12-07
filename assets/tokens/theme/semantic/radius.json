@@ -1,0 +1,14 @@
+{
+  "radius": {
+    "control": {
+      "$value": "{radius.none}",
+      "$type": "dimension",
+      "$description": "$border-radius 0: buttons, fields and every small control are square."
+    },
+    "surface": {
+      "$value": "{radius.none}",
+      "$type": "dimension",
+      "$description": "$border-radius-lg 0: dropdowns, modals, cards and quotes are square too."
+    }
+  }
+}

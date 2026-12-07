@@ -1,0 +1,9 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/card.css */
+@layer tokens {
+  :root {
+    --card-padding-inline: var(--spacing-surface);
+    --card-padding-block: var(--spacing-surface);
+  }
+}

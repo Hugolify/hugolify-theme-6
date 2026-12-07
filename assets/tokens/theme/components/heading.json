@@ -1,0 +1,9 @@
+{
+  "heading": {
+    "marginBlockEnd": {
+      "$value": "{size.40}",
+      "$type": "dimension",
+      "$description": "margin-bottom $grid-gutter-width under the heading of a page."
+    }
+  }
+}

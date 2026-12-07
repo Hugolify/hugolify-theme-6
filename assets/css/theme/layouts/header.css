@@ -1,0 +1,97 @@
+/* theme/layouts/header.css */
+/*
+ * Below the expand breakpoint the header is the design system's bar: the
+ * logo on the left, the menu button on the right.
+ *
+ * Once the menu is inline (params.header.expand) the header stacks: the logo
+ * stands large and centred, the menu runs centred under it, uppercase and
+ * spaced. The header sticks with its logo scrolled out of view, so only the
+ * row of the menu stays at the top of the screen; scrolling down still hides
+ * the whole header (the design system's is-scrolling-down rule, which reads
+ * --header-height).
+ */
+@layer tokens {
+  /* The bar of a tablet holds the taller logo */
+  @media (--tablet) {
+    :root {
+      --header-height: calc(
+        var(--logo-height-tablet) + 2 * var(--header-padding-block)
+      );
+    }
+  }
+
+  @media (--header-expand) {
+    :root {
+      /* What scrolls away above the menu */
+      --header-collapse: calc(
+        var(--header-padding-block-start-expand) +
+          var(--header-logo-height-expand) + var(--header-logo-gap)
+      );
+      /* The row of the menu: a link, or a highlighted button when the menu
+         has one, between the paddings of the row */
+      --header-nav-height: calc(
+        max(
+            var(--nav-font-size) * var(--nav-line-height) + 2 *
+              var(--header-nav-link-padding-block),
+            var(--btn-font-size) * var(--btn-line-height) + 2 *
+              var(--btn-padding-block) + 2 * var(--btn-border-width)
+          ) +
+          2 * var(--header-nav-padding-block)
+      );
+      --header-height: calc(var(--header-collapse) + var(--header-nav-height));
+      /* Whatever sticks under the header (table of contents, docs menu)
+         only has the row of the menu to clear */
+      --header-offset-scroll-up: calc(
+        var(--header-nav-height) + var(--header-offset)
+      );
+      --sidebarmenu-sticky-top: calc(
+        var(--header-nav-height) + var(--spacing-md)
+      );
+    }
+  }
+}
+
+@layer layouts {
+  @media (--header-expand) {
+    header[role='banner'] {
+      padding-block: var(--header-padding-block-start-expand) 0;
+      top: calc(var(--header-collapse) * -1);
+
+      .container {
+        flex-direction: column;
+        gap: var(--header-logo-gap);
+      }
+
+      /* Centred: the design system pushes the menu away with an auto end
+         margin, which in a column would pin the logo to the left */
+      .logo {
+        margin-inline: auto;
+      }
+
+      .main-menu {
+        align-self: stretch;
+      }
+
+      .main-menu .content {
+        justify-content: center;
+      }
+
+      .main-menu .nav {
+        --nav-link-padding-block: var(--header-nav-link-padding-block);
+        --nav-link-padding-inline: var(--header-nav-link-padding-inline);
+        --nav-padding-block: var(--header-nav-padding-block);
+      }
+    }
+  }
+}
+
+@layer components {
+  /* The logo stands large above the menu: the design system sets its height
+     per width rung, the header sets it once the menu is inline, whatever
+     params.header.expand is. */
+  @media (--header-expand) {
+    header[role='banner'] .logo {
+      --logo-height: var(--header-logo-height-expand);
+    }
+  }
+}

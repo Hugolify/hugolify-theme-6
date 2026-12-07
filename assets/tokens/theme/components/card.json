@@ -1,0 +1,15 @@
+{
+  "card": {
+    "padding": {
+      "block": {
+        "$value": "{spacing.surface}",
+        "$type": "dimension",
+        "$description": "A card stands on a ground of its own (the press card, the card of a person, the contact card...) and keeps its text off its edges. The design system pads a card like an item, which this theme does not pad."
+      },
+      "inline": {
+        "$value": "{spacing.surface}",
+        "$type": "dimension"
+      }
+    }
+  }
+}

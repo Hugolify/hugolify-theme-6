@@ -1,0 +1,17 @@
+/* theme/components/project.css */
+@layer components {
+  /* A project is a square image and its name centred under it, in capitals,
+     nothing else */
+  .item.project {
+    --item-align: center;
+
+    > .metas {
+      display: none;
+    }
+
+    .title {
+      letter-spacing: var(--letter-spacing-sm);
+      text-transform: uppercase;
+    }
+  }
+}

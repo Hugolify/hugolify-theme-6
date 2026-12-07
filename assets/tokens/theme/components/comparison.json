@@ -1,0 +1,24 @@
+{
+  "comparison": {
+    "badge": {
+      "color": {
+        "background": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "The badge of a comparison column (Recommended...) stands white on the ground of the column."
+        }
+      }
+    },
+    "item": {
+      "color": {
+        "background": {
+          "highlighted": {
+            "$value": "{color.highlight.default}",
+            "$type": "color",
+            "$description": "The highlighted column of a comparison block takes the highlight colour, where the design system keeps the grey of the other columns. In a block with a ui.theme, the design system gives every column the card ground of that theme."
+          }
+        }
+      }
+    }
+  }
+}

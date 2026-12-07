@@ -1,0 +1,13 @@
+{
+  "badge": {
+    "borderRadius": {
+      "$value": "{radius.none}",
+      "$type": "dimension",
+      "$description": "Square, like every surface of theme 6."
+    },
+    "fontWeight": {
+      "$value": "{fontWeight.normal}",
+      "$type": "fontWeight"
+    }
+  }
+}

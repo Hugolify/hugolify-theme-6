@@ -1,0 +1,9 @@
+/* theme/components/logo.css */
+@layer components {
+  /* A site without a logo image shows its title: uppercase, light and widely
+     spaced, like the name of an architecture practice. The design system
+     reads the spacing from --logo-letter-spacing; the case is set here. */
+  .logo:not(:has(img)) {
+    text-transform: uppercase;
+  }
+}

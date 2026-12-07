@@ -1,0 +1,17 @@
+{
+  "gap": {
+    "default": {
+      "$value": "{size.40}",
+      "$type": "dimension",
+      "$description": "$grid-gutter-width 2.5rem, the one gutter of theme 6: between columns, cards and the rows of cards."
+    },
+    "column": {
+      "$value": "{size.40}",
+      "$type": "dimension"
+    },
+    "row": {
+      "$value": "{size.40}",
+      "$type": "dimension"
+    }
+  }
+}

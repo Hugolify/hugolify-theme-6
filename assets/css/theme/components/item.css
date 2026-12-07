@@ -1,0 +1,32 @@
+/* theme/components/item.css */
+/*
+ * A card of theme 6 is its image with a few words under it: the flat look
+ * comes from the --item-* tokens (no border, no ground, no shadow, see
+ * tokens/theme/components/item.json). What they cannot say lives here; what
+ * one kind of card adds lives in its own file (project.css, publication.css).
+ */
+@layer components {
+  /* A card that opens on its image has no ground: its text lines up with
+     the edges of the image. The design system pads the text of a card
+     (--item-padding-inline, --item-metas-padding-inline), which a card on a
+     ground without an image keeps, the columns of a comparison block for
+     one. */
+  .item:has(> .media) {
+    --item-metas-padding-inline: 0;
+    --item-padding-inline: 0;
+  }
+
+  /* The metas open the text under the image: the title follows them a line
+     gap below instead of a full padding */
+  .item:has(> .metas) {
+    --item-padding-block-start: var(--item-gap);
+  }
+
+  /* A project, a post, a publication, a case study or a page shows its name
+     alone: the image says the rest */
+  .item:is(.casestudy, .page, .post, .project, .publication)
+    > .content
+    > :is(.btn, .description) {
+    display: none;
+  }
+}

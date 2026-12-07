@@ -1,0 +1,9 @@
+{
+  "pagination": {
+    "itemBorderRadius": {
+      "$value": "{radius.none}",
+      "$type": "dimension",
+      "$description": "Square pages."
+    }
+  }
+}

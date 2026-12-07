@@ -1,0 +1,39 @@
+/* theme.css */
+/*
+ * Theme 6 for hugolify-theme-design-system: black and white, Montserrat light,
+ * a large logo centred over an uppercase menu, square corners, outlined
+ * buttons, and cards that are an image with its name under it.
+ *
+ * The design system imports "theme.css" last in its own css/main.css and ships
+ * an empty file under that name: this module is declared before it in
+ * module.yaml, so this file shadows that placeholder. The same goes for the
+ * generated tokens/theme.css.
+ *
+ * What lives here: only what the tokens cannot say. Every value that is a
+ * design decision sits in assets/tokens/theme/ and reaches the CSS as a custom
+ * property.
+ */
+
+/* Base */
+@import './theme/base/fonts.css';
+
+/* Layouts */
+@import './theme/layouts/footer.css';
+@import './theme/layouts/header.css';
+
+/* Components */
+@import './theme/components/btn.css';
+@import './theme/components/card.css';
+@import './theme/components/heading.css';
+@import './theme/components/item.css';
+@import './theme/components/items.css';
+@import './theme/components/logo.css';
+@import './theme/components/main-menu.css';
+@import './theme/components/pagination-between.css';
+@import './theme/components/project.css';
+@import './theme/components/publication.css';
+
+/* Pages */
+@import './theme/pages/home.css';
+@import './theme/pages/project.css';
+@import './theme/pages/publication.css';

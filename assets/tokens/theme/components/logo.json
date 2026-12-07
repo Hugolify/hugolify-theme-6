@@ -1,0 +1,45 @@
+{
+  "logo": {
+    "fontFamily": {
+      "$value": "{fontFamily.sans}",
+      "$type": "fontFamily",
+      "$description": "The text logo, when the site has no logo image: Montserrat light, uppercase and widely spaced (theme/components/logo.css), the way an architect's name is set."
+    },
+    "fontSize": {
+      "$value": "{size.18}",
+      "$type": "dimension"
+    },
+    "fontWeight": {
+      "$value": "{fontWeight.light}",
+      "$type": "fontWeight"
+    },
+    "letterSpacing": {
+      "$value": "{letterSpacing.xl}",
+      "$type": "dimension"
+    },
+    "height": {
+      "default": {
+        "$value": "{size.56}",
+        "$type": "dimension",
+        "$description": "The logo in the bar, beside the menu button: below the expand breakpoint, and the footer's at its own height (footer.json). Once the menu is inline the header gives it header.logoHeightExpand."
+      },
+      "tablet": {
+        "$value": "{size.64}",
+        "$type": "dimension",
+        "$description": "The design system reads one height per width rung and defines none past the tablet: each one is set."
+      },
+      "tabletWide": {
+        "$value": "{size.64}",
+        "$type": "dimension"
+      },
+      "laptop": {
+        "$value": "{size.64}",
+        "$type": "dimension"
+      },
+      "desktop": {
+        "$value": "{size.64}",
+        "$type": "dimension"
+      }
+    }
+  }
+}

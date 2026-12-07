@@ -1,0 +1,33 @@
+/* theme/layouts/footer.css */
+/*
+ * The footer stays white, like the page, and small: its text and the titles
+ * of its menus are set at --footer-font-size, the titles in capitals like
+ * the menu of the header. Its menus keep the size and weight of every menu
+ * of the site (nav.json). From the tablet up the logo and the description of
+ * the site sit side by side, the description on the bottom line of the logo.
+ */
+@layer layouts {
+  footer[role='contentinfo'] {
+    --nav-title-font-size: var(--footer-font-size);
+    --nav-title-font-weight: var(--font-weight-medium);
+    font-size: var(--footer-font-size);
+
+    :is(.footer-title, .nav-title) {
+      letter-spacing: var(--header-nav-letter-spacing);
+      text-transform: uppercase;
+    }
+  }
+
+  @media (--tablet) {
+    footer[role='contentinfo'] .brand {
+      align-items: end;
+      align-self: start;
+      display: flex;
+      gap: var(--spacing-sm);
+
+      .description {
+        margin-block: 0;
+      }
+    }
+  }
+}

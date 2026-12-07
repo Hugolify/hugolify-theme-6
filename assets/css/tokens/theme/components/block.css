@@ -1,0 +1,9 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/block.css */
+@layer tokens {
+  :root {
+    --block-gap: var(--spacing-fluid-sm);
+    --block-padding-block: var(--spacing-fluid-2xl);
+  }
+}

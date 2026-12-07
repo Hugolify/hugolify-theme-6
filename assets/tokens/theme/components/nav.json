@@ -1,0 +1,9 @@
+{
+  "nav": {
+    "fontWeight": {
+      "$value": "{fontWeight.medium}",
+      "$type": "fontWeight",
+      "$description": "500, every menu of the site: the header, its panel on a phone, the footer. The design system leaves --nav-font-weight unset, so a menu would take the light weight of the text. The size stays the design system's, the size of the text (14px)."
+    }
+  }
+}

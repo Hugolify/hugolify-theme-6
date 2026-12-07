@@ -1,0 +1,16 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/logo.css */
+@layer tokens {
+  :root {
+    --logo-font-family: var(--font-family-sans);
+    --logo-font-size: var(--size-18);
+    --logo-font-weight: var(--font-weight-light);
+    --logo-height: var(--size-56);
+    --logo-height-tablet: var(--size-64);
+    --logo-height-tablet-wide: var(--size-64);
+    --logo-height-laptop: var(--size-64);
+    --logo-height-desktop: var(--size-64);
+    --logo-letter-spacing: var(--letter-spacing-xl);
+  }
+}

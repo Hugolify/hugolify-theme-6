@@ -1,0 +1,9 @@
+{
+  "home": {
+    "blockTitleFontSize": {
+      "$value": "min(1.3125rem + 0.75vw, 1.875rem)",
+      "$type": "dimension",
+      "$description": "font-size(1.875rem) on the titles of the home page blocks: the min() is Bootstrap RFS, 24px on a phone and 30px from 1200px."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/semantic/color.css */
+@layer tokens {
+  :root {
+    --color-brand: var(--color-black);
+    --color-brand-hover: var(--color-gray-800);
+    --color-brand-muted: var(--color-gray-100);
+    --color-brand-strong: var(--color-black);
+    --color-heading: var(--color-text);
+    --color-light: var(--color-gray-100);
+    --color-light-hover: var(--color-gray-200);
+    --color-light-muted: var(--color-gray-50);
+    --color-light-strong: var(--color-gray-400);
+    --color-neutral: var(--color-gray-200);
+    --color-neutral-hover: var(--color-gray-300);
+    --color-neutral-muted: var(--color-gray-100);
+    --color-neutral-strong: var(--color-gray-500);
+    --color-on-neutral: var(--color-gray-900);
+  }
+}

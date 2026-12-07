@@ -1,0 +1,13 @@
+{
+  "surtitle": {
+    "fontSize": {
+      "$value": "{size.12}",
+      "$type": "dimension"
+    },
+    "fontWeight": {
+      "$value": "{fontWeight.medium}",
+      "$type": "fontWeight",
+      "$description": "$font-weight-bold 500, the bold of theme 6."
+    }
+  }
+}

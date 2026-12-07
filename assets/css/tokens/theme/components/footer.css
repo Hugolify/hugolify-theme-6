@@ -1,0 +1,14 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/footer.css */
+@layer tokens {
+  :root {
+    --footer-color-background: var(--color-background);
+    --footer-color-text: var(--color-black);
+    --footer-font-size: var(--size-12);
+    --footer-gap: var(--size-40);
+    --footer-logo-height: var(--size-68);
+    --footer-logo-height-tablet: var(--size-68);
+    --footer-padding-block: var(--size-40);
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "item": {
+    "borderWidth": {
+      "$value": "{border.width.none}",
+      "$type": "dimension",
+      "$description": "A card of theme 6 is its image with its name under it: no border, no ground, no shadow, nothing moves under the pointer."
+    },
+    "borderRadius": {
+      "$value": "{radius.none}",
+      "$type": "dimension"
+    },
+    "colorBackground": {
+      "$value": "transparent",
+      "$type": "color"
+    },
+    "colorText": {
+      "$value": "{color.text.default}",
+      "$type": "color"
+    },
+    "gap": {
+      "$value": "{size.8}",
+      "$type": "dimension",
+      "$description": "Between the lines of text under the image."
+    },
+    "mediaBorderWidth": {
+      "$value": "{border.width.none}",
+      "$type": "dimension"
+    },
+    "metasColorBackground": {
+      "$value": "transparent",
+      "$type": "color"
+    },
+    "metasFontSize": {
+      "$value": "{fontSize.small}",
+      "$type": "dimension",
+      "$description": "The date of a card, muted and small."
+    },
+    "metasPaddingBlockStart": {
+      "$value": "{size.16}",
+      "$type": "dimension",
+      "$description": "The text starts 1rem under the image."
+    },
+    "paddingBlockStart": {
+      "$value": "{size.16}",
+      "$type": "dimension"
+    },
+    "paddingBlockEnd": {
+      "$value": "0",
+      "$type": "dimension"
+    },
+    "shadow": {
+      "$value": "{shadow.none}",
+      "$type": "shadow"
+    },
+    "shadowHover": {
+      "$value": "{shadow.none}",
+      "$type": "shadow"
+    },
+    "titleColor": {
+      "$value": "{color.text.default}",
+      "$type": "color"
+    },
+    "titleFontFamily": {
+      "$value": "{fontFamily.text}",
+      "$type": "fontFamily"
+    },
+    "titleFontSize": {
+      "$value": "{size.12}",
+      "$type": "dimension",
+      "$description": "The name of a card, 0.75rem."
+    },
+    "titleFontWeight": {
+      "$value": "{fontWeight.medium}",
+      "$type": "fontWeight",
+      "$description": "font-weight 500."
+    },
+    "titleLineHeight": {
+      "$value": "{lineHeight.snug}",
+      "$type": "number"
+    }
+  }
+}

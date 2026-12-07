@@ -1,0 +1,19 @@
+{
+  "spacing": {
+    "heading": {
+      "$value": "{size.16}",
+      "$type": "dimension",
+      "$description": "$headings-margin-bottom 1rem."
+    },
+    "typography": {
+      "$value": "{size.16}",
+      "$type": "dimension",
+      "$description": "$paragraph-margin-bottom 1rem."
+    },
+    "section": {
+      "$value": "{spacing.fluid.sm}",
+      "$type": "dimension",
+      "$description": "$global-spacing 2.5rem at the top and the bottom of main, on the RFS curve of the SASS theme: 20px on a phone. The design system leaves 60 to 120px."
+    }
+  }
+}

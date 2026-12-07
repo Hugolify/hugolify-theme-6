@@ -1,0 +1,14 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/pagination-between.css */
+@layer tokens {
+  :root {
+    --pagination-between-font-size: var(--font-size-text);
+    --pagination-between-font-weight: var(--font-weight-text);
+    --pagination-between-link-color-background-hover: transparent;
+    --pagination-between-link-color-text-decoration-hover: currentColor;
+    --pagination-between-link-padding-block: 0;
+    --pagination-between-link-padding-inline: 0;
+    --pagination-between-link-shadow-hover: var(--shadow-none);
+  }
+}

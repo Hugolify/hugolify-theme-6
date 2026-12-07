@@ -1,0 +1,10 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/semantic/spacing.css */
+@layer tokens {
+  :root {
+    --spacing-heading: var(--size-16);
+    --spacing-section: var(--spacing-fluid-sm);
+    --spacing-typography: var(--size-16);
+  }
+}

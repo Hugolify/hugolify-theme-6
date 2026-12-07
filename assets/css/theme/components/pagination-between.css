@@ -1,0 +1,8 @@
+/* theme/components/pagination-between.css */
+@layer components {
+  /* The name of the previous and the next entry, in capitals like the
+     names of the cards */
+  .pagination-between a > span {
+    text-transform: uppercase;
+  }
+}

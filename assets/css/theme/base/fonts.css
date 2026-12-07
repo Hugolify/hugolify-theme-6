@@ -1,0 +1,36 @@
+/* theme/base/fonts.css */
+/*
+ * Montserrat, the one family of theme 6, self-hosted from
+ * static/assets/fonts/: the variable face (weights 100 to 900) in its Latin
+ * subset, upright and italic, from @fontsource-variable/montserrat (SIL Open
+ * Font License, see OFL-montserrat.txt). The text and the headings are set
+ * light (300), the buttons and the names of the cards medium (500).
+ *
+ * The url() is relative to the compiled stylesheet, and PostCSS does not rebase
+ * it. Since hugolify-theme v2.48.0 head/css.html publishes the design system's
+ * stylesheet at /assets/css/main.css: it reaches static/assets/fonts/ with
+ * ../fonts/.
+ */
+@font-face {
+  font-display: swap;
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('../fonts/montserrat.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: Montserrat;
+  font-style: italic;
+  font-weight: 100 900;
+  src: url('../fonts/montserrat-italic.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}

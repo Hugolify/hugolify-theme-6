@@ -1,0 +1,27 @@
+/* theme/components/publication.css */
+@layer components {
+  /* The name of the magazine runs under the cover, over the date, where the
+     publications module pins it to the corner of the image */
+  .item.publication {
+    --publication-press-padding-block-start: var(
+      --item-metas-padding-block-start
+    );
+    --publication-press-padding-inline: 0;
+
+    &:has(.media) .press {
+      pointer-events: auto;
+      position: static;
+    }
+
+    /* The press sits beside the text, out of reach of --item-align: in a
+       centred block it would take the centring of the block while the date
+       and the title under it start at the edge */
+    > .press {
+      text-align: var(--item-align, start);
+    }
+
+    > .press + .metas {
+      --item-metas-padding-block-start: var(--item-gap);
+    }
+  }
+}

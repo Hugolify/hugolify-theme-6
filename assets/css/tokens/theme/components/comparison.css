@@ -1,0 +1,9 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/comparison.css */
+@layer tokens {
+  :root {
+    --comparison-badge-color-background: var(--color-white);
+    --comparison-item-color-background-highlighted: var(--color-highlight);
+  }
+}

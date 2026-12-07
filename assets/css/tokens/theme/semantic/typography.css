@@ -1,0 +1,20 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/semantic/typography.css */
+@layer tokens {
+  :root {
+    --font-family-sans: Montserrat, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-weight-control: var(--font-weight-medium);
+    --font-weight-heading: var(--font-weight-normal);
+    --font-weight-text: var(--font-weight-light);
+    --line-height-heading: 1.2;
+    --font-size-heading-01: var(--size-20);
+    --font-size-heading-02: var(--size-18);
+    --font-size-heading-03: var(--size-16);
+    --font-size-heading-04: var(--size-14);
+    --font-size-heading-05: var(--size-12);
+    --font-size-heading-06: var(--size-12);
+    --font-size-small: var(--size-12);
+    --font-size-text: var(--size-14);
+  }
+}

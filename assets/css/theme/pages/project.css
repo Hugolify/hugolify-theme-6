@@ -1,0 +1,62 @@
+/* theme/pages/project.css */
+@layer pages {
+  /* A project opens on its title, then its metas, description, data and
+     share button, across the whole width; the images and the text follow,
+     across the whole width too. The pagination stays last. */
+  .page-projects .container-single > .grid {
+    > .heading {
+      order: -2;
+    }
+
+    > .sidebar {
+      --grid-column: var(--span-full);
+      order: -1;
+    }
+
+    > .content {
+      --grid-column: var(--span-full);
+    }
+  }
+
+  /* From a tablet up, the share button stands in the top right corner of
+     the sidebar, level with the metas; its menu opens to the left
+     (dropdown-menu-end). On a phone it stays last in the column. */
+  @media (--tablet) {
+    .page-projects .container-single > .grid > .sidebar {
+      position: relative;
+
+      > .share {
+        inset-block-start: 0;
+        inset-inline-end: 0;
+        position: absolute;
+      }
+    }
+  }
+
+  /* The data of the project read as columns, a label over its value */
+  .page-projects .sidebar .datas {
+    ul {
+      display: grid;
+      gap: var(--spacing-heading) var(--gap-column);
+      grid-template-columns: repeat(auto-fill, minmax(min(12rem, 100%), 1fr));
+    }
+
+    li {
+      border-block-end: 0;
+      padding-block: 0;
+    }
+
+    dl {
+      display: block;
+      margin-block: 0;
+    }
+
+    dt {
+      font-weight: var(--font-weight-medium);
+    }
+
+    dd {
+      margin-inline-start: 0;
+    }
+  }
+}

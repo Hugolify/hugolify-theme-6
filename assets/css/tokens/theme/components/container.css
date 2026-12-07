@@ -1,0 +1,10 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/container.css */
+@layer tokens {
+  :root {
+    --container-bleed-laptop: 0px;
+    --container-max-width-laptop: calc(var(--size-1280) + 2 * var(--gutter));
+    --container-max-width-desktop: calc(var(--size-1280) + 2 * var(--gutter));
+  }
+}

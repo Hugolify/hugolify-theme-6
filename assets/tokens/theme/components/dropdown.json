@@ -1,0 +1,32 @@
+{
+  "dropdown": {
+    "borderWidth": {
+      "$value": "{border.width.none}",
+      "$type": "dimension",
+      "$description": "$dropdown-border-width 0."
+    },
+    "colorBackground": {
+      "$value": "{color.background.muted.default}",
+      "$type": "color",
+      "$description": "$dropdown-bg $gray-100."
+    },
+    "itemBorderRadius": {
+      "$value": "{radius.none}",
+      "$type": "dimension"
+    },
+    "itemColorBackgroundHover": {
+      "$value": "{color.background.muted.hover}",
+      "$type": "color",
+      "$description": "$dropdown-link-active-bg, a step darker than the menu."
+    },
+    "itemFontSize": {
+      "$value": "{size.12}",
+      "$type": "dimension",
+      "$description": "$dropdown-font-size 12px."
+    },
+    "shadow": {
+      "$value": "{shadow.none}",
+      "$type": "shadow"
+    }
+  }
+}

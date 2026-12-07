@@ -1,0 +1,11 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/press.css */
+@layer tokens {
+  :root {
+    --press-badge-border-radius: var(--radius-none);
+    --press-card-title-font-size: var(--font-size-small);
+    --press-card-title-font-weight: var(--font-weight-medium);
+    --press-metas-font-size: var(--font-size-small);
+  }
+}

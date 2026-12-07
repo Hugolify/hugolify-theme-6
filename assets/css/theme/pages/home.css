@@ -1,0 +1,8 @@
+/* theme/pages/home.css */
+@layer pages {
+  /* The titles of the blocks are larger there. css-base sets the size of
+     each heading on the heading itself, so the h2 is reached directly. */
+  .home-page .block .heading h2 {
+    --font-size-heading: var(--home-block-title-font-size);
+  }
+}

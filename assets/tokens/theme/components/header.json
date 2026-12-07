@@ -1,0 +1,72 @@
+{
+  "header": {
+    "colorBackground": {
+      "$value": "{color.background.default}",
+      "$type": "color",
+      "$description": "$header-background-color white."
+    },
+    "colorLink": {
+      "$value": "{color.black}",
+      "$type": "color"
+    },
+    "colorText": {
+      "$value": "{color.black}",
+      "$type": "color"
+    },
+    "height": {
+      "$value": "calc({logo.height.default} + 2 * {header.paddingBlock})",
+      "$type": "dimension",
+      "$description": "The bar of a phone: the logo between its paddings. Once the menu is inline the header is taller, see theme/layouts/header.css."
+    },
+    "logoHeightExpand": {
+      "$value": "{size.150}",
+      "$type": "dimension",
+      "$description": "150px, the logo standing centred above the menu once the menu is inline (theme/layouts/header.css)."
+    },
+    "logoMaxWidth": {
+      "$value": "none",
+      "$type": "dimension",
+      "$description": "The design system caps the logo image at 85% of its own link, which squeezes it: the image keeps its width."
+    },
+    "logoGap": {
+      "$value": "{size.30}",
+      "$type": "dimension",
+      "$description": "$grid-gutter-width - 10px between the logo and the menu under it, once the menu is inline."
+    },
+    "navLetterSpacing": {
+      "$value": "{letterSpacing.lg}",
+      "$type": "dimension",
+      "$description": "letter-spacing 0.1em, the inline menu is uppercase."
+    },
+    "navLinkPaddingBlock": {
+      "$value": "{size.8}",
+      "$type": "dimension",
+      "$description": "$nav-link-padding-y 0.5rem."
+    },
+    "navLinkPaddingInline": {
+      "$value": "{size.16}",
+      "$type": "dimension",
+      "$description": "$nav-link-padding-x 1rem."
+    },
+    "navPaddingBlock": {
+      "$value": "{size.10}",
+      "$type": "dimension",
+      "$description": "padding: 10px 0 around the inline menu."
+    },
+    "paddingBlock": {
+      "$value": "{size.16}",
+      "$type": "dimension",
+      "$description": "padding-top and padding-bottom 1rem below the expand breakpoint."
+    },
+    "paddingBlockStartExpand": {
+      "$value": "{size.40}",
+      "$type": "dimension",
+      "$description": "padding-top $grid-gutter-width above the logo once the menu is inline; nothing under the menu, its own padding closes the header."
+    },
+    "shadow": {
+      "$value": "{shadow.none}",
+      "$type": "shadow",
+      "$description": "No shadow once it sticks: only the menu stays in view, on the white of the header."
+    }
+  }
+}

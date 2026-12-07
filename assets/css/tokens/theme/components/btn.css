@@ -1,0 +1,23 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/btn.css */
+@layer tokens {
+  :root {
+    --btn-color-background: transparent;
+    --btn-color-background-hover: var(--color-brand);
+    --btn-color-border: var(--color-brand);
+    --btn-color-border-hover: var(--color-brand);
+    --btn-color-text: var(--color-brand);
+    --btn-color-text-hover: var(--color-on-brand);
+    --btn-control-color-background: transparent;
+    --btn-font-size: var(--font-size-text);
+    --btn-line-height: var(--line-height-normal);
+    --btn-padding-inline: var(--size-16);
+    --btn-padding-block: var(--size-12);
+    --btn-shadow: var(--shadow-none);
+    --btn-shadow-hover: var(--shadow-none);
+    --btn-text-transform: uppercase;
+    --btn-border-radius: var(--radius-none);
+    --btn-letter-spacing: var(--letter-spacing-md);
+  }
+}

@@ -1,0 +1,21 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/header.css */
+@layer tokens {
+  :root {
+    --header-color-background: var(--color-background);
+    --header-color-link: var(--color-black);
+    --header-color-text: var(--color-black);
+    --header-height: calc(var(--logo-height) + 2 * var(--header-padding-block));
+    --header-logo-height-expand: var(--size-150);
+    --header-logo-max-width: none;
+    --header-logo-gap: var(--size-30);
+    --header-nav-letter-spacing: var(--letter-spacing-lg);
+    --header-nav-link-padding-block: var(--size-8);
+    --header-nav-link-padding-inline: var(--size-16);
+    --header-nav-padding-block: var(--size-10);
+    --header-padding-block: var(--size-16);
+    --header-padding-block-start-expand: var(--size-40);
+    --header-shadow: var(--shadow-none);
+  }
+}

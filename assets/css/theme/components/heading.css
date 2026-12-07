@@ -1,0 +1,8 @@
+/* theme/components/heading.css */
+@layer components {
+  /* The title of a page or of a block is set in capitals, light: the
+     headings written in the text keep their case. */
+  .heading :is(h1, h2, h3) {
+    text-transform: uppercase;
+  }
+}

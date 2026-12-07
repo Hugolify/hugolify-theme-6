@@ -1,0 +1,27 @@
+{
+  "press": {
+    "badge": {
+      "borderRadius": {
+        "$value": "{radius.none}",
+        "$type": "dimension",
+        "$description": "The name of the magazine under a press cover, on a square of $gray-100."
+      }
+    },
+    "card": {
+      "titleFontSize": {
+        "$value": "{fontSize.small}",
+        "$type": "dimension",
+        "$description": "The name of the magazine is small, over the date."
+      },
+      "titleFontWeight": {
+        "$value": "{fontWeight.medium}",
+        "$type": "fontWeight"
+      }
+    },
+    "metasFontSize": {
+      "$value": "{fontSize.small}",
+      "$type": "dimension",
+      "$description": "The date under the name of the magazine, as small as the name. The design system reads --press-metas-font-size but leaves it unset, so the date took the size of the text."
+    }
+  }
+}

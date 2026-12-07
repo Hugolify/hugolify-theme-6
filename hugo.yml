@@ -1,0 +1,53 @@
+module:
+  mounts:
+    - source: assets
+      target: assets
+    - source: static
+      target: static
+
+# Params
+# _merge: deep on every map that already exists upstream (in hugolify-theme or
+# in a section module): what follows adds to those maps instead of standing in
+# for them, so the keys this theme leaves alone keep their default.
+params:
+  # Thumbnails: a project is a square image with its name under it, three to
+  # a row, where the projects module crops it 4:3 by default
+  projects:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+
+  # A post is drawn like a press cover: the portrait thumbnail of the
+  # publications module, four to a row (tokens/theme/components/items.json)
+  posts:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '306x459'
+      mobile: '138x207'
+      scrollsnap: '240x360'
+      sizes: 100vw, 50vw, 30vw
+
+  # Blocks: the image blocks and the lists of entries are centred, their
+  # heading and their buttons included (block-align-center). A block still
+  # picks another alignment in the admin (ui > align).
+  blocks:
+    _merge: deep
+    figure:
+      _merge: deep
+      ui:
+        _merge: deep
+        align: center
+    latest:
+      _merge: deep
+      ui:
+        _merge: deep
+        align: center
+    selected:
+      _merge: deep
+      ui:
+        _merge: deep
+        align: center

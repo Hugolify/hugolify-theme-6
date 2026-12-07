@@ -1,0 +1,10 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/semantic/grid.css */
+@layer tokens {
+  :root {
+    --gap: var(--size-40);
+    --gap-column: var(--size-40);
+    --gap-row: var(--size-40);
+  }
+}

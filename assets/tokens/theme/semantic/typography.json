@@ -1,0 +1,74 @@
+{
+  "fontFamily": {
+    "sans": {
+      "$value": "Montserrat, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "$type": "fontFamily",
+      "$description": "$font-family-sans-serif and $headings-font-family: one family for the text and the headings, the variable face self-hosted, see assets/css/theme/base/fonts.css."
+    }
+  },
+  "fontSize": {
+    "heading": {
+      "01": {
+        "$value": "{size.20}",
+        "$type": "dimension",
+        "$description": "$h1-font-size 1.25rem: small titles, the images carry the page."
+      },
+      "02": {
+        "$value": "{size.18}",
+        "$type": "dimension",
+        "$description": "$h2-font-size 1.125rem."
+      },
+      "03": {
+        "$value": "{size.16}",
+        "$type": "dimension"
+      },
+      "04": {
+        "$value": "{size.14}",
+        "$type": "dimension"
+      },
+      "05": {
+        "$value": "{size.12}",
+        "$type": "dimension",
+        "$description": "$h5-font-size 0.75rem."
+      },
+      "06": {
+        "$value": "{size.12}",
+        "$type": "dimension"
+      }
+    },
+    "small": {
+      "$value": "{size.12}",
+      "$type": "dimension",
+      "$description": "$small-font-size 0.688rem, rounded up to 0.75rem: Montserrat light is thin at 11px."
+    },
+    "text": {
+      "$value": "{size.14}",
+      "$type": "dimension",
+      "$description": "$font-size-base 0.875rem, fixed, where the design system grows its text from 16 to 18px."
+    }
+  },
+  "fontWeight": {
+    "control": {
+      "$value": "{fontWeight.medium}",
+      "$type": "fontWeight",
+      "$description": "$btn-font-weight $font-weight-bold 500."
+    },
+    "heading": {
+      "$value": "{fontWeight.normal}",
+      "$type": "fontWeight",
+      "$description": "400, the headings of the pages and of the blocks."
+    },
+    "text": {
+      "$value": "{fontWeight.light}",
+      "$type": "fontWeight",
+      "$description": "$font-weight-base 300."
+    }
+  },
+  "lineHeight": {
+    "heading": {
+      "$value": "1.2",
+      "$type": "number",
+      "$description": "$headings-line-height 1.2."
+    }
+  }
+}

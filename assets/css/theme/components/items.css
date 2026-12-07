@@ -1,0 +1,63 @@
+/* theme/components/items.css */
+/*
+ * Projects, press covers and posts run on a fixed grid: one per row on a
+ * phone, then the counts of tokens/theme/components/items.json, three
+ * squares or four portraits from --tablet-wide. The design system fills the
+ * row from a minimum width instead.
+ *
+ * The tracks are sized like the .items-* columns of the design system: a
+ * fixed width per column, auto-fit, so a row with fewer cards than columns
+ * keeps its cards at their width and leaves room the block alignment can
+ * move them in (.block-align-center centres them from --tablet-wide).
+ *
+ * Below the carousel breakpoint the scrollsnap utility takes the grid over:
+ * it sizes each card with min(--items-min-width, --items-carousel-max-width),
+ * so the minimum width is let go to 100% and the carousel width decides alone.
+ */
+@layer components {
+  .items:is(.posts, .projects, .publications) {
+    --items-min-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  @media (--tablet) {
+    .items:is(.posts, .projects, .publications) {
+      grid-template-columns: repeat(
+        auto-fit,
+        calc(
+          (
+              100% - var(--items-column-gap, var(--items-gap)) *
+                (var(--items-cols) - 1)
+            ) /
+            var(--items-cols)
+        )
+      );
+    }
+
+    .items.posts {
+      --items-cols: var(--items-posts-cols-tablet);
+    }
+
+    .items.projects {
+      --items-cols: var(--items-projects-cols-tablet);
+    }
+
+    .items.publications {
+      --items-cols: var(--items-publications-cols-tablet);
+    }
+  }
+
+  @media (--tablet-wide) {
+    .items.posts {
+      --items-cols: var(--items-posts-cols-desktop);
+    }
+
+    .items.projects {
+      --items-cols: var(--items-projects-cols-desktop);
+    }
+
+    .items.publications {
+      --items-cols: var(--items-publications-cols-desktop);
+    }
+  }
+}

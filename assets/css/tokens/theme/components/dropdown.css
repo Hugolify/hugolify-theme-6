@@ -1,0 +1,13 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/dropdown.css */
+@layer tokens {
+  :root {
+    --dropdown-shadow: var(--shadow-none);
+    --dropdown-border-width: var(--border-width-none);
+    --dropdown-color-background: var(--color-background-muted);
+    --dropdown-item-border-radius: var(--radius-none);
+    --dropdown-item-color-background-hover: var(--color-background-muted-hover);
+    --dropdown-item-font-size: var(--size-12);
+  }
+}

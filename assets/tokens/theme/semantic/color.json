@@ -1,0 +1,74 @@
+{
+  "color": {
+    "brand": {
+      "default": {
+        "$value": "{color.black}",
+        "$type": "color",
+        "$description": "$primary black: theme 6 is black and white, the photographs bring the colour."
+      },
+      "hover": {
+        "$value": "{color.gray.800}",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "{color.gray.100}",
+        "$type": "color",
+        "$description": "$gray-100 #F8F9FA, the ground of the dropdowns and of the share button."
+      },
+      "strong": {
+        "$value": "{color.black}",
+        "$type": "color"
+      }
+    },
+    "heading": {
+      "$value": "{color.text.default}",
+      "$type": "color",
+      "$description": "Headings take the body colour, as in Bootstrap, where the design system sets them in black."
+    },
+    "light": {
+      "default": {
+        "$value": "{color.gray.100}",
+        "$type": "color",
+        "$description": "One step lighter than the design system (gray-200): a light block or hero is a whisper of grey on the white page."
+      },
+      "hover": {
+        "$value": "{color.gray.200}",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "{color.gray.50}",
+        "$type": "color"
+      },
+      "strong": {
+        "$value": "{color.gray.400}",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "default": {
+        "$value": "{color.gray.200}",
+        "$type": "color",
+        "$description": "The light grey of the design system, where it sets a mid grey (gray-500): theme 6 keeps its grounds pale."
+      },
+      "hover": {
+        "$value": "{color.gray.300}",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "{color.gray.100}",
+        "$type": "color"
+      },
+      "strong": {
+        "$value": "{color.gray.500}",
+        "$type": "color"
+      }
+    },
+    "on": {
+      "neutral": {
+        "$value": "{color.gray.900}",
+        "$type": "color",
+        "$description": "Dark text on the pale neutral ground, where the design system sets white on its mid grey."
+      }
+    }
+  }
+}

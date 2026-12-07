@@ -1,0 +1,36 @@
+{
+  "footer": {
+    "colorBackground": {
+      "$value": "{color.background.default}",
+      "$type": "color",
+      "$description": "$footer-background-color white, where the design system greys the footer."
+    },
+    "colorText": {
+      "$value": "{color.black}",
+      "$type": "color"
+    },
+    "fontSize": {
+      "$value": "{size.12}",
+      "$type": "dimension",
+      "$description": "$nav-link-font-size 0.75rem for the description and the menus of the footer. Read by theme/layouts/footer.css."
+    },
+    "gap": {
+      "$value": "{size.40}",
+      "$type": "dimension"
+    },
+    "logoHeight": {
+      "$value": "{size.68}",
+      "$type": "dimension",
+      "$description": "70px, the footer logo (params.logo.footer) at every width: the design system would hand it the header's 150px from --tablet-wide."
+    },
+    "logoHeightTablet": {
+      "$value": "{size.68}",
+      "$type": "dimension"
+    },
+    "paddingBlock": {
+      "$value": "{size.40}",
+      "$type": "dimension",
+      "$description": "padding $grid-gutter-width 0."
+    }
+  }
+}

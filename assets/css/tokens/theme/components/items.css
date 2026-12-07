@@ -1,0 +1,14 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/items.css */
+@layer tokens {
+  :root {
+    --items-gap: var(--size-40);
+    --items-posts-cols-tablet: var(--items-publications-cols-tablet);
+    --items-posts-cols-desktop: var(--items-publications-cols-desktop);
+    --items-projects-cols-tablet: 2;
+    --items-projects-cols-desktop: 3;
+    --items-publications-cols-tablet: 3;
+    --items-publications-cols-desktop: 4;
+  }
+}

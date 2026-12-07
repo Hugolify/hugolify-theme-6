@@ -1,0 +1,9 @@
+{
+  "breadcrumb": {
+    "fontSize": {
+      "$value": "{size.12}",
+      "$type": "dimension",
+      "$description": "$breadcrumb-font-size 0.75rem."
+    }
+  }
+}

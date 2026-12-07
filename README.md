@@ -1,0 +1,78 @@
+# hugolify-theme-6
+
+Theme 6 for Hugolify: white and black, Montserrat throughout, a large centred logo over an uppercase spaced menu, outline buttons, centred image blocks and square project thumbnails. Made for architecture and interior design studios.
+
+## Install
+
+Edit `config/_default/module.yaml`.
+
+### V2
+
+This module styles the **design system** only for now: it shadows the design system's `assets/css/theme.css` and `assets/css/tokens/theme.css` placeholders and brings no SASS for hugolify-theme-bootstrap. Declare it **first**, before the section modules, the core theme and the design system: its mounts have to shadow theirs.
+
+```yml
+imports:
+  - path: github.com/hugolify/hugolify-theme-6/v2
+
+  # Section modules
+  - path: github.com/hugolify/hugolify-theme-projects/v2
+  - path: github.com/hugolify/hugolify-theme-publications/v2
+
+  # Core theme
+  - path: github.com/hugolify/hugolify-theme/v2
+
+  # Styling
+  - path: github.com/hugolify/hugolify-theme-design-system
+```
+
+**Minimum versions:**
+
+- hugolify-theme **v2.65.0** or later: the theme centres the image blocks and the lists of entries through `params.blocks.<type>.ui`, which the core reads from that version
+
+Built and checked against hugolify-theme v2.84.0, hugolify-theme-design-system 1.51.1, hugolify-theme-projects v2.3.0 and hugolify-theme-publications v2.8.0.
+
+Update with `hugo mod get github.com/hugolify/hugolify-theme/v2@latest` (same for the section modules).
+
+### What the theme sets
+
+Besides the CSS, `hugo.yml` sets these site parameters, which a site overrides in its own `params.yaml`:
+
+- `projects.thumbnail`: square project thumbnails (`416x416`), where the projects module crops them 4:3
+- `posts.thumbnail`: portrait post thumbnails (`306x459`), the size of the press covers of the publications module, so posts and publications share one grid
+- `blocks.figure.ui`, `blocks.latest.ui` and `blocks.selected.ui`: `align: center`, so these blocks centre their heading, their buttons and a row of cards shorter than the grid. A block still picks another alignment in the admin (`ui` > `align`)
+
+## Font
+
+Montserrat (variable, weights 100 to 900, normal and italic, latin subset) is self-hosted from `static/assets/fonts/`. It is licensed under the SIL Open Font License 1.1, see `OFL-montserrat.txt`.
+
+## Documentation
+
+- [Hugolify documentation](https://www.hugolify.io/docs/)
+- [Design modules](https://www.hugolify.io/docs/customization/design/): design system and Bootstrap compared
+
+## Design tokens
+
+The design-system layer is authored as [DTCG](https://www.designtokens.org/) token files under `assets/tokens/theme/` and compiled to custom properties with [Style Dictionary](https://styledictionary.com/):
+
+```bash
+npm install
+npm run build
+```
+
+This writes `assets/css/tokens/theme/**.css` plus the `assets/css/tokens/theme.css` barrel, both committed: Hugo reads the generated CSS, never the JSON. Run it after touching any token file, and never edit the generated CSS by hand: the next build overwrites it.
+
+These tools only build the tokens here, a site never needs them: `hugo mod npm pack` reads `package.hugo.json`, which lists no dependency, instead of `package.json`.
+
+Hand-written CSS lives in `assets/css/theme/`, one partial per component, layout or page (`components/item.css`, `layouts/header.css`, `pages/project.css`...), and is imported by `assets/css/theme.css`. Values that are design decisions belong in a token file, not in the CSS.
+
+## Releasing
+
+Tags are `v`-prefixed (`v2.0.0`): a `/v2` module path is only resolvable from a `v2.x.y` semver tag. `package.json` starts at 1.0.0, so the first release is a major one:
+
+```bash
+npx release-it major
+```
+
+## Licensing
+
+Hugolify is free for personal or commercial projects (MIT license)

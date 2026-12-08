@@ -68,14 +68,11 @@ Hand-written CSS lives in `assets/css/theme/`, one partial per component, layout
 
 ## Releasing
 
-Tags are `v`-prefixed (`v2.0.0`): a `/v2` module path is only resolvable from a `v2.x.y` semver tag. The theme starts on `v2.0.0-0` prereleases; the next one, then the stable `v2.0.0`:
+Tags are `v`-prefixed (`v2.0.0`): a `/v2` module path is only resolvable from a `v2.x.y` semver tag.
 
 ```bash
-npx release-it prerelease
-npx release-it major
+npx release-it
 ```
-
-A site takes a prerelease by its exact version: `hugo mod get github.com/hugolify/hugolify-theme-6/v2@v2.0.0-0`.
 
 ## Licensing
 

@@ -1,8 +1,0 @@
-/* Do not edit directly, this file was auto-generated. */
-
-/* theme/components/home.css */
-@layer tokens {
-  :root {
-    --home-block-title-font-size: min(1.3125rem + 0.75vw, 1.875rem);
-  }
-}

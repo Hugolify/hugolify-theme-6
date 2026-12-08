@@ -22,7 +22,6 @@
 @import './theme/layouts/header.css';
 
 /* Components */
-@import './theme/components/btn.css';
 @import './theme/components/card.css';
 @import './theme/components/heading.css';
 @import './theme/components/item.css';

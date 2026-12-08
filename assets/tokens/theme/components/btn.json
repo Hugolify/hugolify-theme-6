@@ -57,7 +57,7 @@
     "letterSpacing": {
       "$value": "{letterSpacing.md}",
       "$type": "dimension",
-      "$description": "0.05em. Read by theme/components/btn.css: the design system's .btn sets no letter-spacing of its own."
+      "$description": "0.05em, spaced like the menu. Read by the .btn of @uncinq/css-components since 1.32.0."
     },
     "lineHeight": {
       "$value": "{lineHeight.normal}",

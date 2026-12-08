@@ -26,14 +26,14 @@
   },
   "devDependencies": {
     "@hugolify/prettier-config": "^0.3.1",
-    "@uncinq/component-tokens": "^1.15.0",
+    "@uncinq/component-tokens": "^1.16.0",
     "@uncinq/design-tokens": "^1.11.0",
     "style-dictionary": "^5.0.0"
   },
   "peerDependencies": {
-    "@uncinq/component-tokens": "^1.15.0",
+    "@uncinq/component-tokens": "^1.16.0",
     "@uncinq/css-base": "^1.15.0",
-    "@uncinq/css-components": "^1.31.3",
+    "@uncinq/css-components": "^1.32.0",
     "@uncinq/design-tokens": "^1.11.0"
   }
 }

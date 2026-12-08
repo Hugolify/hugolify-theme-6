@@ -28,6 +28,7 @@ imports:
 **Minimum versions:**
 
 - hugolify-theme **v2.65.0** or later: the theme centres the image blocks and the lists of entries through `params.blocks.<type>.ui`, which the core reads from that version
+- @uncinq/css-components **1.32.0** and @uncinq/component-tokens **1.16.0** or later, in the site's `node_modules`: the buttons read their letter-spacing (`--btn-letter-spacing`) from there. Run `npm update` in a site that installed older ones
 
 Built and checked against hugolify-theme v2.84.0, hugolify-theme-design-system 1.51.1, hugolify-theme-projects v2.3.0 and hugolify-theme-publications v2.8.0.
 
@@ -67,11 +68,14 @@ Hand-written CSS lives in `assets/css/theme/`, one partial per component, layout
 
 ## Releasing
 
-Tags are `v`-prefixed (`v2.0.0`): a `/v2` module path is only resolvable from a `v2.x.y` semver tag. `package.json` starts at 1.0.0, so the first release is a major one:
+Tags are `v`-prefixed (`v2.0.0`): a `/v2` module path is only resolvable from a `v2.x.y` semver tag. The theme starts on `v2.0.0-0` prereleases; the next one, then the stable `v2.0.0`:
 
 ```bash
+npx release-it prerelease
 npx release-it major
 ```
+
+A site takes a prerelease by its exact version: `hugo mod get github.com/hugolify/hugolify-theme-6/v2@v2.0.0-0`.
 
 ## Licensing
 

@@ -1,0 +1,16 @@
+{
+  "hero": {
+    "height": {
+      "$value": "clamp(12.5rem, 11.6197rem + 3.7559vw, 15rem)",
+      "$type": "dimension",
+      "$description": "200px on a phone to 240px from 1440px, half the design system's 400 to 480px: the hero of a page is its title and a line or two, close under the menu. A longer hero grows past it."
+    },
+    "home": {
+      "height": {
+        "$value": "clamp(15rem, 13.2394rem + 7.5117vw, 20rem)",
+        "$type": "dimension",
+        "$description": "240px on a phone to 320px from 1440px, half the design system's 480 to 640px."
+      }
+    }
+  }
+}

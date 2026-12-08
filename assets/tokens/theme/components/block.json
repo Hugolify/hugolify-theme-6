@@ -4,11 +4,6 @@
       "$value": "{spacing.fluid.sm}",
       "$type": "dimension",
       "$description": "$global-spacing 2.5rem between the heading, the content and the footing of a block, on the RFS curve of the SASS theme: 20px on a phone."
-    },
-    "paddingBlock": {
-      "$value": "{spacing.fluid.2xl}",
-      "$type": "dimension",
-      "$description": "The design system's own spacing between blocks, its --spacing-section (60 to 120px): this theme narrows --spacing-section for the edges of main, so the blocks name the value itself. Two blocks on the same ground share one padding (block-theme.css)."
     }
   }
 }

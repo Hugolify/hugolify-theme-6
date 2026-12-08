@@ -37,8 +37,8 @@ Update with `hugo mod get github.com/hugolify/hugolify-theme/v2@latest` (same fo
 
 Besides the CSS, `hugo.yml` sets these site parameters, which a site overrides in its own `params.yaml`:
 
-- `projects.thumbnail`: square project thumbnails (`416x416`), where the projects module crops them 4:3
-- `posts.thumbnail`: portrait post thumbnails (`306x459`), the size of the press covers of the publications module, so posts and publications share one grid
+- `projects.thumbnail`: square project thumbnails (`416x416`), where the projects module crops them 4:3. The same square for `casestudies`, `expertises`, `jobs`, `places`, `products`, `realestates` and `services`
+- `posts.thumbnail` and `events.thumbnail`: portrait thumbnails (`306x459`), the size of the press covers of the publications module, so posts, events and publications share one look
 - `blocks.figure.ui`, `blocks.latest.ui` and `blocks.selected.ui`: `align: center`, so these blocks centre their heading, their buttons and a row of cards shorter than the grid. A block still picks another alignment in the admin (`ui` > `align`)
 
 ## Font

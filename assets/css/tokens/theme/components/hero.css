@@ -1,0 +1,9 @@
+/* Do not edit directly, this file was auto-generated. */
+
+/* theme/components/hero.css */
+@layer tokens {
+  :root {
+    --hero-height: clamp(12.5rem, 11.6197rem + 3.7559vw, 15rem);
+    --hero-home-height: clamp(15rem, 13.2394rem + 7.5117vw, 20rem);
+  }
+}

@@ -11,7 +11,9 @@ module:
 # for them, so the keys this theme leaves alone keep their default.
 params:
   # Thumbnails: a project is a square image with its name under it, three to
-  # a row, where the projects module crops it 4:3 by default
+  # a row, where the projects module crops it 4:3 by default. A case study,
+  # an expertise, a job, a place, a product, a real estate and a service
+  # take the same square.
   projects:
     _merge: deep
     thumbnail:
@@ -19,10 +21,84 @@ params:
       desktop: '416x416'
       mobile: '300x300'
       scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  casestudies:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  expertises:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  jobs:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  places:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  products:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  realestates:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
+
+  services:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '416x416'
+      mobile: '300x300'
+      scrollsnap: '240x240'
+      sizes: 100vw, 50vw, 33vw
 
   # A post is drawn like a press cover: the portrait thumbnail of the
-  # publications module, four to a row (tokens/theme/components/items.json)
+  # publications module, four to a row (tokens/theme/components/items.json).
+  # An event takes the same portrait.
   posts:
+    _merge: deep
+    thumbnail:
+      _merge: deep
+      desktop: '306x459'
+      mobile: '138x207'
+      scrollsnap: '240x360'
+      sizes: 100vw, 50vw, 30vw
+
+  events:
     _merge: deep
     thumbnail:
       _merge: deep

@@ -34,6 +34,5 @@
 @import './theme/components/publication.css';
 
 /* Pages */
-@import './theme/pages/home.css';
 @import './theme/pages/project.css';
 @import './theme/pages/publication.css';

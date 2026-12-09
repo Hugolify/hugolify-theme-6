@@ -8,16 +8,16 @@
     text-transform: uppercase;
 
     a:where(:not(.btn)) {
-      text-decoration-line: none;
+      text-decoration-color: transparent;
 
       &.active,
       &[aria-current='page'] {
-        text-decoration-line: underline;
+        text-decoration-color: currentColor;
       }
 
       @media (hover: hover) and (pointer: fine) {
         &:hover {
-          text-decoration-line: underline;
+          text-decoration-color: currentColor;
         }
       }
     }

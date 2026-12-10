@@ -1,0 +1,11 @@
+// A site without a logo image shows its title: uppercase, light and widely
+// spaced, like the name of an architecture practice. The image of a logo
+// takes its height from --logo-height (theme/layouts/_header.sass) or
+// $footer-logo-height.
+.logo
+    font-family: $font-family-sans-serif
+    font-size: $logo-font-size
+    font-weight: $font-weight-light
+    letter-spacing: $logo-letter-spacing
+    &:not(:has(img))
+        text-transform: uppercase

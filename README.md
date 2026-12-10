@@ -8,7 +8,7 @@ Edit `config/_default/module.yaml`.
 
 ### V2
 
-This module styles the **design system** only for now: it shadows the design system's `assets/css/theme.css` and `assets/css/tokens/theme.css` placeholders and brings no SASS for hugolify-theme-bootstrap. Declare it **first**, before the section modules, the core theme and the design system: its mounts have to shadow theirs.
+This module carries both styling layers, so it works with either design module. Declare it **first**, before the section modules, the core theme and the styling module: its mounts have to shadow theirs (the placeholders of the design system, the SASS variables and theme file of hugolify-theme-bootstrap).
 
 ```yml
 imports:
@@ -21,16 +21,20 @@ imports:
   # Core theme
   - path: github.com/hugolify/hugolify-theme/v2
 
-  # Styling
-  - path: github.com/hugolify/hugolify-theme-design-system
+  # Styling, one of the two
+  - path: github.com/hugolify/hugolify-theme-design-system # CSS + design tokens
+  # - path: github.com/hugolify/hugolify-theme-bootstrap   # SASS + Bootstrap 5
 ```
+
+With **hugolify-theme-design-system** the theme comes from `assets/css/` and `assets/tokens/`; with **hugolify-theme-bootstrap** it comes from `assets/sass/`.
 
 **Minimum versions:**
 
 - hugolify-theme **v2.65.0** or later: the theme centres the image blocks and the lists of entries through `params.blocks.<type>.ui`, which the core reads from that version
-- @uncinq/css-components **1.32.0** and @uncinq/component-tokens **1.16.0** or later, in the site's `node_modules`: the buttons read their letter-spacing (`--btn-letter-spacing`) from there. Run `npm update` in a site that installed older ones
+- @uncinq/css-components **1.32.0** and @uncinq/component-tokens **1.16.0** or later, in the site's `node_modules`, with the design system: the buttons read their letter-spacing (`--btn-letter-spacing`) from there. Run `npm update` in a site that installed older ones
+- hugolify-theme-bootstrap **v1.41.0** or later, with Bootstrap: it reads the alignment of the blocks (`block-align-*`, and `$block-align`, which the theme sets to `start`) and the carousel classes of the core on the selected and latest blocks
 
-Built and checked against hugolify-theme v2.84.0, hugolify-theme-design-system 1.51.1, hugolify-theme-projects v2.3.0 and hugolify-theme-publications v2.8.0.
+Built and checked against hugolify-theme v2.84.0, hugolify-theme-design-system 1.51.1, hugolify-theme-projects v2.3.0 and hugolify-theme-publications v2.8.0. The SASS layer was built and checked against hugolify-theme v2.88.0, hugolify-theme-bootstrap v1.41.0, hugolify-theme-projects v2.4.0 and hugolify-theme-publications v2.8.0.
 
 Update with `hugo mod get github.com/hugolify/hugolify-theme/v2@latest` (same for the section modules).
 
@@ -41,6 +45,8 @@ Besides the CSS, `hugo.yml` sets these site parameters, which a site overrides i
 - `projects.thumbnail`: square project thumbnails (`416x416`), where the projects module crops them 4:3. The same square for `casestudies`, `expertises`, `jobs`, `places`, `products`, `realestates` and `services`
 - `posts.thumbnail` and `events.thumbnail`: portrait thumbnails (`306x459`), the size of the press covers of the publications module, so posts, events and publications share one look
 - `blocks.figure.ui`, `blocks.latest.ui` and `blocks.selected.ui`: `align: center`, so these blocks centre their heading, their buttons and a row of cards shorter than the grid. A block still picks another alignment in the admin (`ui` > `align`)
+
+With hugolify-theme-bootstrap the box of a card image does not follow the thumbnail: `assets/sass/theme/components/_item.sass` sets it to the same square and portrait (`--bs-aspect-ratio`). A site that changes these thumbnails sets `--bs-aspect-ratio` to match in its `assets/sass/site.sass`.
 
 ## Font
 
@@ -65,6 +71,16 @@ This writes `assets/css/tokens/theme/**.css` plus the `assets/css/tokens/theme.c
 These tools only build the tokens here, a site never needs them: `hugo mod npm pack` reads `package.hugo.json`, which lists no dependency, instead of `package.json`.
 
 Hand-written CSS lives in `assets/css/theme/`, one partial per component, layout or page (`components/item.css`, `layouts/header.css`, `pages/project.css`...), and is imported by `assets/css/theme.css`. Values that are design decisions belong in a token file, not in the CSS.
+
+## SASS
+
+The hugolify-theme-bootstrap layer needs no build step: Hugo compiles it with the site's stylesheet.
+
+- `assets/sass/abstracts/_variables.sass` shadows the file of the same name in hugolify-theme-bootstrap, which it replaces whole: the variables of Bootstrap and of Hugolify, set to the values of the token files (colours, Montserrat, sizes, square corners, buttons, dropdowns), plus the few variables of the theme itself (`$header-logo-height-expand`, `$logo-font-size`...)
+- `assets/sass/theme.sass` shadows the empty placeholder hugolify-theme-bootstrap imports after its own styles, and imports `assets/sass/hugolify-theme-6.sass`
+- `assets/sass/theme/` holds one partial per component, layout or page, named after the CSS partial it mirrors (`components/_item.sass` for `components/item.css`)
+
+A site overrides these variables in its own `assets/sass/abstracts/_variables-site.sass`, read right after, and adds its rules in `assets/sass/site.sass`. To put a font of its own in front of Montserrat, it falls back on Bootstrap's custom property: `$font-family-base: "My Font", var(--bs-font-sans-serif)`. Written after a name, the list `$font-family-sans-serif` would nest in parentheses and the browser would drop the whole value.
 
 ## Releasing
 

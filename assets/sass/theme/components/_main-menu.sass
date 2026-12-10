@@ -1,0 +1,19 @@
+// Uppercase and spaced, in the bar and in the panel of a phone alike. Only
+// the page the visitor is on is underlined, and the link under the pointer:
+// hugolify-theme-bootstrap underlines a link with .active, the core marks the
+// current page with aria-current. The highlighted item is an outlined button
+// (theme/components/_btn.sass). The header lays the menu out
+// (theme/layouts/_header.sass).
+header[role="banner"] .main-menu .nav
+    letter-spacing: $header-nav-letter-spacing
+    text-transform: uppercase
+    a:not(.btn)[aria-current="page"]
+        text-decoration-color: currentColor
+
+// The grey panel of every dropdown ($dropdown-bg), where
+// hugolify-theme-bootstrap tints the one of the menu from the header. Same
+// specificity as its rule: in the panel of a phone its transparent dropdown
+// (.main-menu .nav .dropdown-menu) still wins
+.main-menu .dropdown-menu
+    --bs-dropdown-bg: #{$dropdown-bg}
+    --bs-dropdown-link-hover-bg: #{$dropdown-link-hover-bg}

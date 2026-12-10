@@ -1,0 +1,19 @@
+// Once the page is wide enough (lg), a publication reads like a spread: the
+// cover and the pages on the left, over the whole height; the title tops the
+// right column, the press card, the description and the share button follow
+// it. The left column spans three rows and the last one is 1fr: its height
+// lands there, and the title and the card stay together at the top. Below,
+// the publications module keeps the title over the pages and the sidebar.
+.page-publications .container-single > .grid
+    @include media-breakpoint-up(lg)
+        grid-template-rows: auto auto 1fr
+
+        > .heading
+            grid-column: span 4 / -1
+            grid-row: 1
+        > .content
+            grid-column: 1 / span 8
+            grid-row: 1 / span 3
+        > .sidebar
+            grid-column: span 4 / -1
+            grid-row: 2

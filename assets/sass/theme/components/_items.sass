@@ -1,0 +1,29 @@
+// Projects, press covers and posts run on a fixed grid: one per row on a
+// phone, then two projects or three portraits from md, three squares or four
+// portraits from lg. The modules extend Bootstrap's .row-cols-* with other
+// counts, which these widths outrank. The rows are as far apart as the
+// columns.
+//
+// On a home page the latest entries scroll sideways below lg: the scroll-snap
+// mixin of hugolify-theme-bootstrap (components/_latest.sass) sizes those
+// cards and outranks these widths.
+.items:is(.posts, .projects, .publications)
+    --bs-gutter-y: #{$grid-gutter-width}
+    > *
+        width: 100%
+
+.items.projects
+    @include media-breakpoint-up(md)
+        > *
+            width: percentage(divide(1, 2))
+    @include media-breakpoint-up(lg)
+        > *
+            width: percentage(divide(1, 3))
+
+.items:is(.posts, .publications)
+    @include media-breakpoint-up(md)
+        > *
+            width: percentage(divide(1, 3))
+    @include media-breakpoint-up(lg)
+        > *
+            width: percentage(divide(1, 4))

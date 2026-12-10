@@ -1,0 +1,70 @@
+// A card of theme 6 is its image with a few words under it: no border, no
+// ground, and the image does not zoom on hover. What one kind of card adds
+// lives in its own file (_project.sass, _publication.sass).
+.item
+    --bs-card-bg: transparent
+    --bs-card-border-width: 0
+
+    // The image, then the name of the magazine and the metas, then the text:
+    // the metas open the text, as in the design system
+    > .media
+        order: -2
+    > .press,
+    > .metas
+        margin-bottom: 0
+        order: -1
+
+    // From md hugolify-theme-bootstrap lays the metas out as a flex row, which
+    // squeezes the date and the category into the width of a card: the
+    // category wraps under the date instead, flush with it
+    > .metas
+        @include media-breakpoint-up(md)
+            column-gap: .5rem
+            flex-wrap: wrap
+            > *:not(:first-child)
+                margin-left: 0
+
+    // The name is medium, where the titles are normal
+    .title,
+    .name
+        font-weight: $font-weight-medium
+
+    @media (hover: hover) and (pointer: fine)
+        a:hover ~ .media img
+            transform: none
+
+// A card that opens on its image has no ground: its text lines up with the
+// edges of the image and stops with it. A card on a ground without an image,
+// a column of a comparison block for one, keeps the padding of Bootstrap.
+.item:has(> .media)
+    --bs-card-spacer-x: 0
+    > .content
+        padding-bottom: 0
+    > .press,
+    > .metas
+        margin-top: 1rem
+        padding-bottom: 0
+        padding-top: 0
+    > .press ~ .metas
+        margin-top: .5rem
+
+// The metas open the text under the image: the title follows them half a
+// line below instead of a full padding
+.item:has(> .media):has(> .metas, > .press) > .content
+    padding-top: .5rem
+
+// A project, a post, a publication, a case study or a page shows its name
+// alone: the image says the rest
+.item:is(.casestudy, .page, .post, .project, .publication) > .content > :is(.btn, .description)
+    display: none
+
+// The box of the image follows the thumbnails of hugo.yml: a square for a
+// case study, an expertise, a job, a place, a product, a project, a real
+// estate and a service, a portrait for an event and a post. A publication
+// keeps the portrait of its module. A site that changes these thumbnails sets
+// --bs-aspect-ratio to match in its site.sass.
+.item:is(.casestudy, .expertise, .job, .place, .product, .project, .realestate, .service) .media
+    --bs-aspect-ratio: 100%
+
+.item:is(.event, .post) .media
+    --bs-aspect-ratio: 150%

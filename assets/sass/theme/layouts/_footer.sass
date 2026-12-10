@@ -1,0 +1,15 @@
+// The footer stays white, like the page ($footer-background-color), and
+// small: its text and the titles of its menus are set at $small-font-size,
+// the titles in capitals like the menu of the header. Its menus keep the size
+// of every menu of the site ($nav-link-font-size, or the size of the text when
+// a site leaves it unset), where a link would inherit the small text.
+footer[role="contentinfo"]
+    font-size: $small-font-size
+
+    .footer-title,
+    .nav-title
+        letter-spacing: $header-nav-letter-spacing
+        text-transform: uppercase
+
+    .nav
+        --bs-nav-link-font-size: #{if($nav-link-font-size, $nav-link-font-size, $font-size-base)}

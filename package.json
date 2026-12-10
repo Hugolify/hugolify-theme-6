@@ -17,7 +17,9 @@
     "hugo",
     "hugo-theme",
     "design-system",
-    "design-tokens"
+    "design-tokens",
+    "bootstrap",
+    "sass"
   ],
   "license": "MIT",
   "type": "module",

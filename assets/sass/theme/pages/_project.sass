@@ -1,0 +1,55 @@
+// A project opens on its title, then its metas, description, data and share
+// button, across the whole width; the images and the text follow, across the
+// whole width too. The pagination stays last.
+.page-projects .container-single > .grid
+    // A column with a gap, like the sidebar of the design system: the share
+    // button, out of the flow from md and hidden below, leaves no margin
+    // behind it
+    > .sidebar
+        @include margin-bottom($global-spacing)
+        display: flex
+        flex-direction: column
+        gap: $global-spacing-semi
+        > *
+            margin-bottom: 0
+
+    @include media-breakpoint-up(md)
+        > .sidebar
+            grid-column: 1 / -1
+            grid-row: 2
+        > .content
+            grid-column: 1 / -1
+            grid-row: 3
+        > nav
+            grid-column: 1 / -1
+
+        // The share button stands in the top right corner of the sidebar,
+        // level with the metas; its menu opens to the left
+        // (dropdown-menu-end). On a phone hugolify-theme-bootstrap hides it.
+        > .sidebar
+            position: relative
+            > .share
+                position: absolute
+                right: 0
+                top: 0
+
+    // On a phone the sidebar comes before the images too
+    @include media-breakpoint-down(md)
+        > .sidebar
+            margin-top: 0
+            order: 2
+
+    // Across the whole width the text keeps the measure of a paragraph, as
+    // the design system does for every paragraph
+    > .sidebar > .description,
+    > .content > .content-body > :is(p, ul, ol)
+        max-width: 70ch
+
+// The data of the project read as columns, a label over its value
+.page-projects .sidebar .datas
+    ul
+        display: grid
+        gap: 1rem $grid-gutter-width
+        grid-template-columns: repeat(auto-fill, minmax(#{"min(12rem, 100%)"}, 1fr))
+    li
+        margin-bottom: 0

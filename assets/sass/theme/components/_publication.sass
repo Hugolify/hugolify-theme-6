@@ -1,0 +1,11 @@
+// The name of the magazine runs under the cover, over the date
+// (theme/components/_item.sass), in the normal weight of a badge where the
+// publications module sets it medium
+.item.publication .press span
+    --bs-badge-font-weight: #{$badge-font-weight}
+    // A long name wraps inside its ground and starts at the edge, like the
+    // date and the title under it: Bootstrap keeps a badge on one centred
+    // line, which runs over the next card
+    line-height: 1.25
+    text-align: start
+    white-space: normal

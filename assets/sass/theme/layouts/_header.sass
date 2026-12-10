@@ -1,0 +1,61 @@
+// Below $navbar-expand the header is hugolify-theme-bootstrap's bar: the logo
+// on the left, the menu button on the right.
+//
+// Once the menu is inline the header stacks: the logo stands large and
+// centred, the menu runs centred under it, uppercase and spaced
+// (theme/components/_main-menu.sass). The header sticks with its logo
+// scrolled out of view, so only the row of the menu stays at the top of the
+// screen; scrolling down still hides the whole header
+// (hugolify-theme-bootstrap's is-scrolling-down rule, which reads
+// --header-height).
+header[role="banner"]
+    padding-bottom: $header-padding-y
+    padding-top: $header-padding-y
+    @include media-breakpoint-up(md)
+        --logo-height: #{$logo-height-md}
+
+    @if $navbar-expand != false
+        @include media-breakpoint-up($navbar-expand)
+            // What scrolls away above the menu
+            $collapse: calc(#{$header-padding-top-expand} + #{$header-logo-height-expand} + #{$header-logo-gap})
+            // The row of the menu: a link, or a highlighted button when the
+            // menu has one, the taller of the two, between the paddings of
+            // the row ($btn-border-width is a custom property, $border-width
+            // its value)
+            $nav-height: calc(#{$btn-font-size} * #{$btn-line-height} + #{$btn-padding-y * 2} + #{$border-width * 2} + #{$header-nav-padding-y * 2})
+            --header-height: calc(#{$collapse} + #{$nav-height})
+            --logo-height: #{$header-logo-height-expand}
+            padding-bottom: 0
+            padding-top: $header-padding-top-expand
+            top: calc(#{$collapse} * -1)
+
+            // A logo without an image is a line of text, far shorter than
+            // the image: the header would scroll out of view whole
+            &:not(:has(.logo img))
+                $collapse-text: calc(#{$header-padding-top-expand} + #{$logo-font-size * $line-height-base} + #{$header-logo-gap})
+                --header-height: calc(#{$collapse-text} + #{$nav-height})
+                top: calc(#{$collapse-text} * -1)
+
+            > nav > .container
+                flex-direction: column
+                gap: $header-logo-gap
+
+            // Centred: the bar keeps the logo at 85% of its width, to leave
+            // room for the menu button
+            .logo
+                margin-left: auto
+                margin-right: auto
+                max-width: none
+
+            .main-menu
+                align-self: stretch
+                .content
+                    justify-content: center
+                // hugolify-theme-bootstrap pushes the menu to the right with
+                // an auto margin, and pulls the last one by the padding of a
+                // link so its text lines up with the container
+                .nav
+                    margin-left: 0
+                    margin-right: 0
+                    padding-bottom: $header-nav-padding-y
+                    padding-top: $header-nav-padding-y

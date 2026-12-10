@@ -1,0 +1,19 @@
+// A button of theme 6 is outlined in black and fills on hover, uppercase and
+// spaced; medium, with square corners ($btn-font-weight, $border-radius).
+//
+// hugolify-theme-bootstrap fills a few buttons with a colour of their own,
+// which theme 6 outlines too: the highlighted item of the menu, the buttons of
+// a block footing, of the press card and of the editorial and paragraph
+// blocks. The hero and the call to action block keep theirs, a black button
+// then an outlined one, as in the design system.
+.btn,
+.block-editorial .btn,
+.block-paragraph .btn,
+.footing .btn,
+.main-menu .nav-item-highlighted a,
+div.press .btn
+    @include button-outline-variant($primary)
+    // The outline mixin leaves the ground alone: these buttons were filled
+    --bs-btn-bg: transparent
+    letter-spacing: .05em
+    text-transform: uppercase

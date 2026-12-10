@@ -1,0 +1,8 @@
+// The title of a page or of a block is set in capitals, normal weight: the
+// headings written in the text keep their case. The gutter under it.
+.heading
+    @include margin-bottom($grid-gutter-width)
+    h1,
+    h2,
+    h3
+        text-transform: uppercase

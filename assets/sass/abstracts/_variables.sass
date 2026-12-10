@@ -1,0 +1,154 @@
+// Theme 6 for hugolify-theme-bootstrap: the variables of Bootstrap and of
+// Hugolify, set to the values of the design-system layer (assets/tokens/theme/).
+//
+// This file shadows hugolify-theme-bootstrap's abstracts/_variables.sass, which
+// it replaces whole: the values of that file a theme keeps are restated here.
+// It is read before Bootstrap, so Bootstrap's own variables ($gray-100, $black)
+// do not exist yet: write values, not references to them. A site overrides any
+// of these in its own abstracts/_variables-site.sass, read right after.
+//
+// https://github.com/twbs/bootstrap/blob/v5.3.8/scss/_variables.scss
+
+// Theme 6: the header once the menu is inline ($navbar-expand). The logo
+// stands centred over the menu; when the header sticks, the logo scrolls out
+// of view and only the row of the menu stays (theme/layouts/_header.sass)
+$header-padding-y: 1rem
+$header-padding-top-expand: 2.5rem
+$header-logo-height-expand: 150px
+$header-logo-gap: 1.875rem
+$header-nav-letter-spacing: .1em
+$header-nav-padding-y: .625rem
+
+// Grays: the palette of the design system, the text sits on gray-900
+$gray-100: #F3F4F6
+$gray-200: #E5E7EB
+$gray-300: #D1D5DB
+$gray-400: #9CA3AF
+$gray-500: #6B7280
+$gray-600: #4B5563
+$gray-700: #374151
+$gray-800: #1F2937
+$gray-900: #111827
+
+// Colours: black and white. Links take the colour of the text
+$primary: #000000
+$body-bg: #FFFFFF
+$body-color: $gray-900
+$link-color: $body-color
+
+// Hugolify: the header, the hero and the footer stay white, like the page
+$header-background-color: #FFFFFF
+$header-color: #000000
+$footer-background-color: #FFFFFF
+$footer-color: #000000
+$hero-background-color: #FFFFFF
+$hero-color: $body-color
+$hero-min-height: 15rem
+$hero-min-height-mobile: 12.5rem
+$home-hero-min-height: 20rem
+$home-hero-min-height-mobile: 15rem
+
+// Logo: 56px in the bar of a phone, 64px from a tablet, 150px over the
+// inline menu ($header-logo-height-expand); 68px in the footer
+$logo-height: 56px
+$logo-height-md: 64px
+$footer-logo-height: 68px
+// A logo without an image is the title of the site, light and widely spaced
+$logo-font-size: 1.125rem
+$logo-letter-spacing: .2em
+// The bar of a phone: the logo between the paddings of the header. Read by
+// the rule that hides the header while scrolling down and by the anchor
+// offset; the header sets its own height once the menu is inline
+$header-height: 88px
+
+// Grid: 40px between the columns and the cards, and a container of 1280px of
+// content on large screens (1320px less the gutter)
+$grid-gutter-width: 2.5rem
+
+// Spacing: 40px around the blocks and the page, and between the heading, the
+// content and the footing of a block (tokens/theme/components/block.json).
+// Hugolify derives $global-spacing-double and $global-spacing-semi from it
+$global-spacing: 2.5rem
+// The heading of a block starts at the edge, like the design system: the
+// image blocks and the lists are centred by hugo.yml (ui > align: center)
+$block-align: start
+
+// Fonts: Montserrat throughout (theme/base/_fonts.sass), light text, the
+// titles normal, the buttons, the menus and the names of the cards medium
+$font-family-sans-serif: Montserrat, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+$font-weight-light: 300
+$font-weight-normal: 400
+$font-weight-medium: 500
+$font-weight-bold: 500
+$font-weight-base: $font-weight-light
+$font-weight-bolder: bolder
+$font-size-base: .875rem
+$small-font-size: .75rem
+$headings-font-family: $font-family-sans-serif
+$headings-font-weight: $font-weight-normal
+$headings-line-height: 1.2
+$headings-margin-bottom: 1rem
+// Small titles: the images carry the page
+$h1-font-size: 1.25rem
+$h2-font-size: 1.125rem
+$h3-font-size: 1rem
+$h4-font-size: .875rem
+$h5-font-size: .75rem
+$h6-font-size: .75rem
+
+// Square corners everywhere
+$border-radius: 0
+$border-radius-sm: 0
+$border-radius-lg: 0
+$border-radius-xl: 0
+$border-radius-xxl: 0
+
+// Alert
+$alert-link-font-weight: normal
+
+// Badge
+$badge-font-size: .75rem
+$badge-font-weight: $font-weight-normal
+
+// Breadcrumb
+$breadcrumb-font-size: .75rem
+$breadcrumb-margin-bottom: 0
+$breadcrumb-padding-y: .625rem
+
+// Buttons: outlined in black, uppercase and spaced (theme/components/_btn.sass)
+$btn-close-opacity: 1
+$btn-font-weight: $font-weight-medium
+$btn-padding-y: .75rem
+$btn-padding-x: 1rem
+
+// Dropdown: a grey panel, no border, no shadow
+$dropdown-bg: $gray-100
+$dropdown-border-width: 0
+$dropdown-box-shadow: none
+$dropdown-color: #000000
+$dropdown-font-size: .75rem
+$dropdown-link-color: #000000
+$dropdown-link-hover-color: #000000
+$dropdown-link-hover-bg: $gray-200
+$dropdown-link-active-color: #000000
+$dropdown-link-active-bg: $gray-200
+
+// Form
+$form-label-font-size: $small-font-size
+$form-label-font-weight: $font-weight-bold
+
+// Hr
+$hr-margin-y: 2.8rem
+
+// Modal
+$modal-content-bg: $body-bg
+$modal-content-color: $body-color
+
+// Navigation: every menu is medium; the header holds its own padding
+$nav-link-font-weight: $font-weight-medium
+$navbar-padding-y: 0
+
+// Pagination
+$pagination-padding-y: .5rem
+$pagination-padding-x: .75rem
+$pagination-disabled-bg: transparent

@@ -5,19 +5,19 @@
  * squares or four portraits from --tablet-wide. The design system fills the
  * row from a minimum width instead.
  *
- * The tracks are sized like the .items-* columns of the design system: a
- * fixed width per column, auto-fit, so a row with fewer cards than columns
- * keeps its cards at their width and leaves room the block alignment can
- * move them in (.block-align-center centres them from --tablet-wide).
+ * Only the column count changes: --items-cols, which the grid of
+ * css-components reads, is one on a phone. From --tablet the tracks are sized
+ * like the .items-* columns of the design system: a fixed width per column,
+ * auto-fit, so a row with fewer cards than columns keeps its cards at their
+ * width and leaves room the block alignment can move them in
+ * (.block-align-center centres them from --tablet-wide).
  *
- * Below the carousel breakpoint the scrollsnap utility takes the grid over:
- * it sizes each card with min(--items-min-width, --items-carousel-max-width),
- * so the minimum width is let go to 100% and the carousel width decides alone.
+ * --items-min-width is left to the design system: the scrollsnap utility
+ * sizes a card with it while the row scrolls.
  */
 @layer components {
   .items:is(.posts, .projects, .publications) {
-    --items-min-width: 100%;
-    grid-template-columns: minmax(0, 1fr);
+    --items-cols: 1;
   }
 
   @media (--tablet) {

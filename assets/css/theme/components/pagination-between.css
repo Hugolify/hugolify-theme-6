@@ -1,5 +1,12 @@
 /* theme/components/pagination-between.css */
 @layer components {
+  /* The links keep their padding, so the ground on hover breathes, and
+     pull back by as much so their text lines up with the container */
+  .pagination-between a {
+    margin-block: calc(var(--pagination-between-link-padding-block) * -1);
+    margin-inline: calc(var(--pagination-between-link-padding-inline) * -1);
+  }
+
   /* The name of the previous and the next entry, in capitals like the
      names of the cards */
   .pagination-between a > span {

@@ -9,23 +9,9 @@
       "$value": "{fontWeight.text}",
       "$type": "fontWeight"
     },
-    "linkColorBackgroundHover": {
-      "$value": "transparent",
-      "$type": "color",
-      "$description": "No ground under the pointer: the name is underlined instead."
-    },
     "linkColorTextDecorationHover": {
       "$value": "currentColor",
       "$type": "color"
-    },
-    "linkPaddingBlock": {
-      "$value": "0",
-      "$type": "dimension",
-      "$description": "The links line up with the edges of the container."
-    },
-    "linkPaddingInline": {
-      "$value": "0",
-      "$type": "dimension"
     },
     "linkShadowHover": {
       "$value": "{shadow.none}",

@@ -115,24 +115,3 @@ params:
       mobile: '138x207'
       scrollsnap: '240x360'
       sizes: 100vw, 50vw, 30vw
-
-  # Blocks: the image blocks and the lists of entries are centred, their
-  # heading and their buttons included (block-align-center). A block still
-  # picks another alignment in the admin (ui > align).
-  blocks:
-    _merge: deep
-    figure:
-      _merge: deep
-      ui:
-        _merge: deep
-        align: center
-    latest:
-      _merge: deep
-      ui:
-        _merge: deep
-        align: center
-    selected:
-      _merge: deep
-      ui:
-        _merge: deep
-        align: center

@@ -1,0 +1,36 @@
+/* theme/components/btn.css */
+/*
+ * Outlined buttons in the brand colour (components/btn.json): on a dark,
+ * black or neutral block, and in a dark, black or neutral hero, the brand
+ * colour would sit on a ground as dark as it, so the outline and the text
+ * take the text colour of the block, and fill with it on hover.
+ *
+ * The tokens resolve on :root, where --color-brand is the page's: they are
+ * set again on the block itself. A push card has its own ground (the muted
+ * one of the block): its button follows the text colour of that ground.
+ */
+@layer components {
+  :is(.hero-black, .hero-dark, .hero-neutral) {
+    --btn-color-border: var(--hero-color-text);
+    --btn-color-border-hover: var(--hero-color-text);
+    --btn-color-background-hover: var(--hero-color-text);
+    --btn-color-text: var(--hero-color-text);
+    --btn-color-text-hover: var(--hero-color-background);
+  }
+
+  :is(.block-black, .block-dark, .block-neutral) {
+    --btn-color-border: var(--color-text);
+    --btn-color-border-hover: var(--color-text);
+    --btn-color-background-hover: var(--color-text);
+    --btn-color-text: var(--color-text);
+    --btn-color-text-hover: var(--block-color-background);
+
+    .push-card {
+      --btn-color-border: var(--color-on-muted);
+      --btn-color-border-hover: var(--color-on-muted);
+      --btn-color-background-hover: var(--color-on-muted);
+      --btn-color-text: var(--color-on-muted);
+      --btn-color-text-hover: var(--color-background-muted);
+    }
+  }
+}

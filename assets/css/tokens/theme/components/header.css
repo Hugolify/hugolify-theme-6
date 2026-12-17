@@ -4,8 +4,8 @@
 @layer tokens {
   :root {
     --header-color-background: var(--color-background);
-    --header-color-link: var(--color-black);
-    --header-color-text: var(--color-black);
+    --header-color-link: var(--color-brand);
+    --header-color-text: var(--color-brand);
     --header-height: calc(var(--logo-height) + 2 * var(--header-padding-block));
     --header-logo-height-expand: var(--size-150);
     --header-logo-max-width: none;

@@ -6,7 +6,7 @@
       "$description": "$footer-background-color white, where the design system greys the footer."
     },
     "colorText": {
-      "$value": "{color.black}",
+      "$value": "{color.text.default}",
       "$type": "color"
     },
     "fontSize": {

@@ -6,11 +6,11 @@
       "$description": "$header-background-color white."
     },
     "colorLink": {
-      "$value": "{color.black}",
+      "$value": "{color.brand.default}",
       "$type": "color"
     },
     "colorText": {
-      "$value": "{color.black}",
+      "$value": "{color.brand.default}",
       "$type": "color"
     },
     "height": {

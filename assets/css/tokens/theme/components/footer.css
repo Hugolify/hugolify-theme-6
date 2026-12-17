@@ -4,7 +4,7 @@
 @layer tokens {
   :root {
     --footer-color-background: var(--color-background);
-    --footer-color-text: var(--color-black);
+    --footer-color-text: var(--color-text);
     --footer-font-size: var(--size-12);
     --footer-gap: var(--size-40);
     --footer-logo-height: var(--size-68);

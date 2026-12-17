@@ -33,6 +33,7 @@ With **hugolify-theme-design-system** the theme comes from `assets/css/` and `as
 - hugolify-theme **v2.65.0** or later: the theme centres the image blocks and the lists of entries through `params.blocks.<type>.ui`, which the core reads from that version
 - @uncinq/css-components **1.32.0** and @uncinq/component-tokens **1.16.0** or later, in the site's `node_modules`, with the design system: the buttons read their letter-spacing (`--btn-letter-spacing`) from there. Run `npm update` in a site that installed older ones
 - hugolify-theme-bootstrap **v1.41.0** or later, with Bootstrap: it reads the alignment of the blocks (`block-align-*`, and `$block-align`, which the theme sets to `start`) and the carousel classes of the core on the selected and latest blocks
+- hugolify-theme-design-system **1.53.0** or later, with the design system: it loads the palette set by `params.palette` (hugolify-theme-palettes); older versions keep the grey and sienna defaults of @uncinq/design-tokens
 
 Built and checked against hugolify-theme v2.84.0, hugolify-theme-design-system 1.51.1, hugolify-theme-projects v2.3.0 and hugolify-theme-publications v2.8.0. The SASS layer was built and checked against hugolify-theme v2.88.0, hugolify-theme-bootstrap v1.41.0, hugolify-theme-projects v2.4.0 and hugolify-theme-publications v2.8.0.
 
@@ -45,6 +46,17 @@ Besides the CSS, `hugo.yml` sets these site parameters, which a site overrides i
 - `projects.thumbnail`: square project thumbnails (`416x416`), where the projects module crops them 4:3. The same square for `casestudies`, `expertises`, `jobs`, `places`, `products`, `realestates` and `services`
 - `posts.thumbnail` and `events.thumbnail`: portrait thumbnails (`306x459`), the size of the press covers of the publications module, so posts, events and publications share one look
 - `blocks.figure.ui`, `blocks.latest.ui` and `blocks.selected.ui`: `align: center`, so these blocks centre their heading, their buttons and a row of cards shorter than the grid. A block still picks another alignment in the admin (`ui` > `align`)
+- `palette: mono`: the colours, see below
+
+## Colours
+
+With hugolify-theme-design-system, the colours come from [hugolify-theme-palettes](https://github.com/hugolify/hugolify-theme-palettes), imported by this module: **mono** by default (black and white on cool greys, pale light and neutral grounds). Another palette of the module in the site's `config/_default/params.yaml`:
+
+```yml
+palette: sand
+```
+
+The theme reads semantic colours only: the header takes `--color-brand` (black in mono), the footer `--color-text`. With hugolify-theme-bootstrap the colours stay those of `assets/sass/abstracts/_variables.sass`, the palettes do not apply.
 
 With hugolify-theme-bootstrap the box of a card image does not follow the thumbnail: `assets/sass/theme/components/_item.sass` sets it to the same square and portrait (`--bs-aspect-ratio`). A site that changes these thumbnails sets `--bs-aspect-ratio` to match in its `assets/sass/site.sass`.
 

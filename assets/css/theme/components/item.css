@@ -10,8 +10,11 @@
      the edges of the image. The design system pads the text of a card
      (--item-padding-inline, --item-metas-padding-inline), which a card on a
      ground without an image keeps, the columns of a comparison block for
-     one. */
+     one. In a block theme (light, dark...) the text has no padding to sit
+     in, so the veil that theme paints behind a card would show as a bare
+     band: the card stays on the ground of the block. */
   .item:has(> .media) {
+    --item-color-background: transparent;
     --item-metas-padding-inline: 0;
     --item-padding-inline: 0;
   }

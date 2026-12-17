@@ -35,8 +35,12 @@
 
 // A card that opens on its image has no ground: its text lines up with the
 // edges of the image and stops with it. A card on a ground without an image,
-// a column of a comparison block for one, keeps the padding of Bootstrap.
+// a column of a comparison block for one, keeps the padding of Bootstrap. In
+// a block theme (light, dark...) the card stays on the ground of the block:
+// the veil that theme paints behind a card would show as a bare band around
+// text without padding.
 .item:has(> .media)
+    --item-color-background: transparent
     --bs-card-spacer-x: 0
     > .content
         padding-bottom: 0
